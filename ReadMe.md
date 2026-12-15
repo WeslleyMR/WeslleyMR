@@ -1,5 +1,8 @@
 # 💫 Sobre mim:
-👨‍💻 Estudante de Front e Back-End<br>🏫 Cursando Bacharel em Tecnologia da Informação pela Universidade Virtual do Estado de São Paulo<br>🌟 A procura de estágio 
+👨‍💻 Desenvolvedor Full-Stack
+<br>🏅 Formado em ADS pelo Centro Universitário Eniac<br>
+<br>🏫 Cursando Bacharel em Tecnologia da Informação pela Universidade Virtual do Estado de São Paulo<br>
+🌟 A procura de estágio e Desenvolvedor Júnior Full-Stack
 
 
 ## 🌐 Redes Sociais:
