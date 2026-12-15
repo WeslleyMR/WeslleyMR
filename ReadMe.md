@@ -1,5 +1,5 @@
 # 💫 Sobre mim:
-👨‍💻 Estudante de Front e Back-End<br>🏫 Cursando ADS no Centro Universitário Eniac<br>🌟 A procura de estágio 
+👨‍💻 Estudante de Front e Back-End<br>🏫 Cursando Bacharel em Tecnologia da Informação pela Universidade Virtual do Estado de São Paulo<br>🌟 A procura de estágio 
 
 
 ## 🌐 Redes Sociais:
